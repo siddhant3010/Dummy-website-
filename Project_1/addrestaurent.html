@@ -1,0 +1,276 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Restaurant</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:40px;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,.2),
+                rgba(0,0,0,.2)
+            ),
+            linear-gradient(
+                135deg,
+                #e23744,
+                #ff5a5f
+            );
+        }
+
+        .container{
+            width:700px;
+            max-width:100%;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 15px 40px rgba(0,0,0,.2);
+        }
+
+        h1{
+            text-align:center;
+            color:#e23744;
+            margin-bottom:30px;
+        }
+
+        .form-group{
+            margin-bottom:18px;
+        }
+
+        label{
+            display:block;
+            margin-bottom:8px;
+            font-weight:600;
+            color:#444;
+        }
+
+        input,
+        select,
+        textarea{
+            width:100%;
+            padding:12px;
+            border:1px solid #ddd;
+            border-radius:10px;
+            font-size:15px;
+        }
+
+        textarea{
+            resize:vertical;
+            min-height:120px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus{
+            outline:none;
+            border-color:#e23744;
+            box-shadow:0 0 0 3px rgba(226,55,68,.15);
+        }
+
+        .row{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:15px;
+        }
+
+        .btn{
+            width:100%;
+            padding:14px;
+            border:none;
+            border-radius:10px;
+            background:#e23744;
+            color:white;
+            font-size:16px;
+            font-weight:600;
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:#c92d39;
+            transform:translateY(-2px);
+        }
+
+        @media(max-width:768px){
+
+            .row{
+                grid-template-columns:1fr;
+            }
+
+            .container{
+                padding:25px;
+            }
+
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Add Your Restaurant</h1>
+
+        <form>
+
+            <div class="form-group">
+                <label for="restaurant-name">
+                    Restaurant Name
+                </label>
+                <input
+                    type="text"
+                    id="restaurant-name"
+                    placeholder="Enter restaurant name"
+                    required>
+            </div>
+
+            <div class="row">
+
+                <div class="form-group">
+                    <label for="owner-name">
+                        Owner Name
+                    </label>
+                    <input
+                        type="text"
+                        id="owner-name"
+                        placeholder="Owner name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">
+                        Contact Number
+                    </label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Contact number"
+                        required>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="email">
+                    Business Email
+                </label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="restaurant@email.com"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="address">
+                    Restaurant Address
+                </label>
+                <textarea
+                    id="address"
+                    placeholder="Enter complete address"
+                    required></textarea>
+            </div>
+
+            <div class="row">
+
+                <div class="form-group">
+                    <label for="city">
+                        City
+                    </label>
+                    <input
+                        type="text"
+                        id="city"
+                        placeholder="Enter city"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cuisine">
+                        Cuisine Type
+                    </label>
+
+                    <select id="cuisine" required>
+                        <option value="">
+                            Select Cuisine
+                        </option>
+                        <option>North Indian</option>
+                        <option>South Indian</option>
+                        <option>Chinese</option>
+                        <option>Italian</option>
+                        <option>Fast Food</option>
+                        <option>Bakery</option>
+                        <option>Multi Cuisine</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="form-group">
+                    <label for="opening-time">
+                        Opening Time
+                    </label>
+                    <input
+                        type="time"
+                        id="opening-time">
+                </div>
+
+                <div class="form-group">
+                    <label for="closing-time">
+                        Closing Time
+                    </label>
+                    <input
+                        type="time"
+                        id="closing-time">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="image">
+                    Upload Restaurant Image
+                </label>
+                <input
+                    type="file"
+                    id="image"
+                    accept="image/*">
+            </div>
+
+            <div class="form-group">
+                <label for="description">
+                    Restaurant Description
+                </label>
+                <textarea
+                    id="description"
+                    placeholder="Tell customers about your restaurant"></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Submit Restaurant
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
+```
